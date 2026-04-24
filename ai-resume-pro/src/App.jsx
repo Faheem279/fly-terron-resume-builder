@@ -2,18 +2,18 @@ import { useState, useRef, useEffect, useCallback } from "react";
 
 /* ═══════════════════════════════════════════════════════════════
    FLY TERRON AI RESUME BUILDER
-   Developed by: Mir Faheem Mehraj
+   Developed by: NAZIA BANO
    Company: Fly Terron
    Email: flyterron@gmail.com
-   Contact: +91 6006126500
+   Contact: +91 9103945124
 ═══════════════════════════════════════════════════════════════ */
 
 const BRAND = {
   name: "Fly Terron",
   product: "AI Resume Builder",
-  developer: "Mir Faheem Mehraj",
+  developer: "NAZIA BANO",
   email: "flyterron@gmail.com",
-  phone: "+91 6006126500",
+  phone: "+91 9103945124",
   tagline: "Land your dream job with AI-powered, ATS-optimized resumes",
 };
 
